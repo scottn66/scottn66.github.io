@@ -3,42 +3,42 @@
     "unit": "actuarial-pricing",
     "url": "/actuarial-pricing.html",
     "title": "Pricing Risk \u00b7 An Actuarial Track",
-    "last_modified": "2026-09-28T00:24:03-07:00",
+    "last_modified": "2026-12-04T14:20:24-08:00",
     "kind": "page"
   },
   {
     "unit": "applied-decision-theory",
     "url": "/applied-decision-theory.html",
     "title": "Applied Decision Theory \u00b7 A Word-Problem Playground",
-    "last_modified": "2026-10-10T13:08:08-07:00",
+    "last_modified": "2026-12-04T14:20:24-08:00",
     "kind": "page"
   },
   {
     "unit": "arxiv_scraper",
     "url": "/arxiv_scraper.html",
     "title": "arXiv scraper: category browse and search | Scott Nelson",
-    "last_modified": "2026-10-19T01:30:08-07:00",
+    "last_modified": "2026-12-04T14:20:24-08:00",
     "kind": "page"
   },
   {
     "unit": "bitcoin-power-law",
     "url": "/bitcoin-power-law/",
     "title": "Does Bitcoin Follow a Power Law? \u2014 An Econometric Autopsy",
-    "last_modified": "2026-10-19T01:30:08-07:00",
+    "last_modified": "2026-12-06T14:01:24-08:00",
     "kind": "project"
   },
   {
     "unit": "cartography",
     "url": "/cartography.html",
     "title": "City cartography viewer | Scott Nelson",
-    "last_modified": "2026-10-19T01:30:08-07:00",
+    "last_modified": "2026-12-06T14:01:44-08:00",
     "kind": "page"
   },
   {
     "unit": "cartography-landing",
     "url": "/cartography_landing.html",
     "title": "City cartography: street maps over terrain | Scott Nelson",
-    "last_modified": "2026-10-19T01:30:08-07:00",
+    "last_modified": "2026-12-06T14:01:44-08:00",
     "kind": "page"
   },
   {
@@ -59,84 +59,91 @@
     "unit": "decision-theory",
     "url": "/decision-theory.html",
     "title": "The Value of Knowing You \u00b7 Decision Theory \u2192 Causality",
-    "last_modified": "2026-10-10T13:08:08-07:00",
+    "last_modified": "2026-12-04T14:20:24-08:00",
     "kind": "page"
   },
   {
     "unit": "demographics",
     "url": "/demographics/",
     "title": "The Shape of People to Come \u00b7 Demographics as Destiny, Audited",
-    "last_modified": "2026-09-25T02:54:07-07:00",
+    "last_modified": "2026-12-04T14:21:01-08:00",
     "kind": "project"
   },
   {
     "unit": "hmm",
     "url": "/HMM.html",
     "title": "Hidden Markov models and Viterbi for NER | Scott Nelson",
-    "last_modified": "2026-10-19T01:30:08-07:00",
+    "last_modified": "2026-12-06T14:01:34-08:00",
     "kind": "page"
   },
   {
     "unit": "mab",
     "url": "/MAB.html",
     "title": "Multi-armed bandits: Thompson sampling vs. UCB | Scott Nelson",
-    "last_modified": "2026-10-19T01:30:08-07:00",
+    "last_modified": "2026-12-06T14:01:34-08:00",
     "kind": "page"
   },
   {
     "unit": "mandelbrot",
     "url": "/mandelbrot.html",
     "title": "Mandelbrot explorer | Scott Nelson",
-    "last_modified": "2026-10-19T01:30:08-07:00",
+    "last_modified": "2026-12-06T14:01:44-08:00",
     "kind": "page"
   },
   {
     "unit": "mandelbrot_landing",
     "url": "/mandelbrot_landing.html",
     "title": "Mandelbrot explorer: how it works | Scott Nelson",
-    "last_modified": "2026-10-19T01:30:08-07:00",
+    "last_modified": "2026-12-06T14:01:44-08:00",
     "kind": "page"
   },
   {
     "unit": "ner-taggers",
     "url": "/ner-taggers.html",
     "title": "From Counts to Context: HMM \u2192 LSTM \u2192 BERT for NER",
-    "last_modified": "2026-09-28T00:24:03-07:00",
+    "last_modified": "2026-12-06T14:01:34-08:00",
     "kind": "page"
   },
   {
     "unit": "q",
     "url": "/Q.html",
     "title": "The Speedy Q-Learning Crawler, and the 60% gap we didn't see",
-    "last_modified": "2026-09-28T00:24:03-07:00",
+    "last_modified": "2026-12-04T14:20:24-08:00",
     "kind": "page"
   },
   {
     "unit": "robot-arm-sim",
     "url": "/robot-arm-sim/",
     "title": "Q-learning crawler: technical write-up | Scott Nelson",
-    "last_modified": "2026-10-19T01:30:08-07:00",
+    "last_modified": "2026-12-04T14:20:24-08:00",
     "kind": "project"
   },
   {
     "unit": "sep_scraper",
     "url": "/sep_scraper.html",
     "title": "Stanford Encyclopedia of Philosophy scraper | Scott Nelson",
-    "last_modified": "2026-10-19T01:30:08-07:00",
+    "last_modified": "2026-12-04T14:20:24-08:00",
     "kind": "page"
   },
   {
     "unit": "solar",
     "url": "/solar/",
     "title": "Is solar worth it? \u2014 Solar Viability",
-    "last_modified": "2026-09-25T02:54:07-07:00",
+    "last_modified": "2026-12-04T14:20:24-08:00",
+    "kind": "project"
+  },
+  {
+    "unit": "spinpitch",
+    "url": "/spinpitch/",
+    "title": "spinpitch \u00b7 spinning, magnetic spheres",
+    "last_modified": "2026-11-24T14:43:55-08:00",
     "kind": "project"
   },
   {
     "unit": "wikipedia_scraper",
     "url": "/wikipedia_scraper.html",
     "title": "Wikipedia scraper: link graph in SQLite | Scott Nelson",
-    "last_modified": "2026-10-19T01:30:08-07:00",
+    "last_modified": "2026-12-04T14:20:24-08:00",
     "kind": "page"
   }
 ]
