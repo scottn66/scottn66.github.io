@@ -17,7 +17,7 @@
     "unit": "arxiv_scraper",
     "url": "/arxiv_scraper.html",
     "title": "arXiv scraper: category browse and search | Scott Nelson",
-    "last_modified": "2026-12-04T14:20:24-08:00",
+    "last_modified": "2026-12-06T14:05:10-08:00",
     "kind": "page"
   },
   {
@@ -38,7 +38,7 @@
     "unit": "cartography-landing",
     "url": "/cartography_landing.html",
     "title": "City cartography: street maps over terrain | Scott Nelson",
-    "last_modified": "2026-12-06T14:01:44-08:00",
+    "last_modified": "2026-12-06T14:05:10-08:00",
     "kind": "page"
   },
   {
@@ -108,7 +108,7 @@
     "unit": "q",
     "url": "/Q.html",
     "title": "The Speedy Q-Learning Crawler, and the 60% gap we didn't see",
-    "last_modified": "2026-12-04T14:20:24-08:00",
+    "last_modified": "2026-12-06T14:05:10-08:00",
     "kind": "page"
   },
   {
@@ -122,7 +122,7 @@
     "unit": "sep_scraper",
     "url": "/sep_scraper.html",
     "title": "Stanford Encyclopedia of Philosophy scraper | Scott Nelson",
-    "last_modified": "2026-12-04T14:20:24-08:00",
+    "last_modified": "2026-12-06T14:05:10-08:00",
     "kind": "page"
   },
   {
@@ -143,7 +143,7 @@
     "unit": "wikipedia_scraper",
     "url": "/wikipedia_scraper.html",
     "title": "Wikipedia scraper: link graph in SQLite | Scott Nelson",
-    "last_modified": "2026-12-04T14:20:24-08:00",
+    "last_modified": "2026-12-06T14:05:10-08:00",
     "kind": "page"
   }
 ]
