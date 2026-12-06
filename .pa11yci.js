@@ -28,6 +28,9 @@ const rootPages = [
   'resume.html',
   'sep_scraper.html',
   'wikipedia_scraper.html',
+  // Hand-written public note. Nested reports stay off this list; this page
+  // is in it so a new WCAG failure here fails the build.
+  'notes/latency-ceilings.html',
 ];
 
 const projectFrontDoors = [
@@ -47,17 +50,6 @@ const urls = [...rootPages, ...projectFrontDoors].map((path) => {
       url,
       ignore: [
         'WCAG2AA.Principle2.Guideline2_4.2_4_1.G1,G123,G124.NoSuchID',
-      ],
-    };
-  }
-
-  // modal-title is an empty template inside a display:none Bootstrap dialog;
-  // openModal() fills the heading before the dialog is shown.
-  if (path === 'dashboard.html') {
-    return {
-      url,
-      ignore: [
-        'WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2',
       ],
     };
   }
